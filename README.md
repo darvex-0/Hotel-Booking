@@ -106,15 +106,6 @@ Built with performance and aesthetics in mind, the system leverages **Next.js 13
 
 ---
 
-## 📸 Screenshots
-
-<div align="center">
-  <p><b>Guest Portal Home</b></p>
-  <img src="https://via.placeholder.com/800x450.png?text=Guest+Portal+Mockup" width="80%">
-  <br><br>
-  <p><b>Admin Management Dashboard</b></p>
-  <img src="https://via.placeholder.com/800x450.png?text=Admin+Dashboard+Mockup" width="80%">
-</div>
 
 ---
 
